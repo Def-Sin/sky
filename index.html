@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Подарочный сертификат</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-bubble"></div>
+    <div class="background-bubble right"></div>
+
+    <div class="card-container">
+        <div class="card" id="initialCard">
+            <h1>ПОДАРОЧНЫЙ СЕРТИФИКАТ</h1>
+            <div class="name-label">Настоящим подтверждается, что</div>
+            <div class="name">Рудакова Елена Владимировна</div>
+            <div class="gift-message">награждается особенным подарком за смелость, заботу и любовь ❤️</div>
+            <div class="highlight">ПРЫЖОК С ПАРАШЮТОМ</div>
+            <div class="period">🗓️ Период действия: с 6 по 13 марта</div>
+            <div class="code">
+                 Код активации:<br>
+                <span style="font-size: 28px;">ELENA-SKY-2026</span>
+            </div>
+            <button class="btn" onclick="activateCertificate()">Активировать сертификат</button>
+        </div>
+        <div class="card" id="finalCard">
+            <div class="emoji-big"><img src="456.png" alt="Цветы" width="100%"></div>
+            <h1 style="font-size: 32px; margin-bottom: 10px;">С ДНЁМ РОЖДЕНИЯ!</h1>
+            <div class="birthday-message">
+                Елена Владимировна!<br><br>
+                Пусть этот день подарит море улыбок,<br>
+                тепла и самых приятных сюрпризов!<br><br>
+                Здоровья, счастья и исполнения желаний <br><br>
+                С любовью и самыми тёплыми пожеланиями ❤️
+            </div>
+            <div class="signature">
+                Михаил и Екатерина
+            </div>
+            <img src="123.png" alt="Цветы" width="50%">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
